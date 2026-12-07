@@ -6,8 +6,11 @@ I refuse to even touch any tooling that has Claude or other Agents in their Cont
 
 Planned Features:
 Native support for Toby Fox's Halloween Hack
+
 60 FPS
+
 Modding support
+
 Borders based on the games progression (A la UNDERTALE/DELTARUNE's console ports.)
 
 Features that will NOT be added (I will decline any PRs or Issues pertaining to anything listed.):
