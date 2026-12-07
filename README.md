@@ -5,6 +5,7 @@ AI Policy:
 I refuse to even touch any tooling that has Claude or other Agents in their Contributors List, I will only use the toolings (Minus PVSnesLib.) listed here: https://snes.nesdev.org/wiki/Tools
 
 Planned Features:
+
 Native support for Toby Fox's Halloween Hack
 
 60 FPS
